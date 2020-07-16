@@ -1,4 +1,4 @@
-The `human/infection/SARS-CoV-2/scotland/mortality` dataset is stored in the following way.
+### Example 1: The `human/infection/SARS-CoV-2/scotland/mortality` dataset
 
 Source data is on the Boydorr server:  
 `../../srv/ftp/scrc/human/infection/SARS-CoV-2/scotland/mortality/20200716.0.csv`  
