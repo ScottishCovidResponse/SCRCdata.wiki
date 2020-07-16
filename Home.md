@@ -1,3 +1,3 @@
-Example source data and data product files uploaded to Boydorr server:
-../../srv/ftp/scrc/human/infection/SARS-CoV-2/scotland/mortality/20200716.0.csv
-../../srv/ftp/scrc/human/infection/SARS-CoV-2/scotland/mortality/20200716.0.h5
+Example source data and data product files uploaded to Boydorr server:  
+../../srv/ftp/scrc/human/infection/SARS-CoV-2/scotland/mortality/20200716.0.csv  
+../../srv/ftp/scrc/human/infection/SARS-CoV-2/scotland/mortality/20200716.0.h5  
