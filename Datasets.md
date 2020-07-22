@@ -1,5 +1,3 @@
-## Datasets
-
 Submission scripts for following datasets are available in the `inst/scripts` directory.
 
 | Dataset                   | Description                                    | Uploaded |
