@@ -1,3 +1,5 @@
+The download_from_url() function is provided by the SCRCdataAPI package.
+
 ```
 download_from_url(
       url = "http://sedsh127.sedsh.gov.uk",
