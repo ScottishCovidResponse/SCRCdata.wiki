@@ -4,10 +4,10 @@ For a dataset that is downloaded only once, filenames are written thus:
 * `0.1.0.csv`
 * `0.1.0.h5`
 
-For a dataset that is downloaded daily, filenames are written thus:
+For a dataset that is downloaded daily, filenames are written thus (named after the download date):
 
 * `1.20200716.0.csv`
-* `1.20200716.0.h5`
+* `1.20200716.0.h5` 
 
 If there's a bugfix to the dataset, then you'd go from `1.20200716.0.csv` to `1.20200716.1.csv`.
 
