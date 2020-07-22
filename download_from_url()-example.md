@@ -1,4 +1,4 @@
-The download_from_url() function is provided by the SCRCdataAPI package.
+The download_from_url() function is contained within the SCRCdataAPI package
 
 ```
 download_from_url(
