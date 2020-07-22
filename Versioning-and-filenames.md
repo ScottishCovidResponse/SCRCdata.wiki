@@ -1,4 +1,6 @@
-For a dataset that is downloaded only once, filenames are written thus (major.minor.patch):
+## For a dataset that is downloaded only once
+
+Filenames are written thus (major.minor.patch):
 
 * `0.1.0.toml` 
 * `0.1.0.csv`
@@ -12,7 +14,9 @@ You can increase minor numbers a bit more freely than that if you're making a bi
 
 You might want to start the disease data with `0.20200722.0`, etc. until you're really confident that it's all good and you're happy to make a `1.2020mmdd.0` release, it's up to you.
 
-For a dataset that is downloaded daily, filenames are written thus (named after the download date):
+## For a dataset that is downloaded daily
+
+Filenames are written thus (named after the download date):
 
 * `1.20200716.0.csv`
 * `1.20200716.0.h5` 
