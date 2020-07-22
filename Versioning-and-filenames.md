@@ -1,6 +1,6 @@
 ## For a dataset that is downloaded only once
 
-Filenames are written thus (major.minor.patch):
+Filenames are written thus (`major.minor.patch`):
 
 * `0.1.0.toml` 
 * `0.1.0.csv`
