@@ -1,3 +1,5 @@
+## Installation instructions
+
 This package is dependent on the SCRCdataAPI package being installed:
 
 ```{r}
