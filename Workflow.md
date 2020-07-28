@@ -1,6 +1,6 @@
 ### Example 1: The `human/infection/SARS-CoV-2/scotland/mortality` dataset
 
-1. Copy the [upload_dataset.R](https://github.com/ScottishCovidResponse/SCRCdata/blob/master/inst/templates/upload_dataset.R) script, located in `ScottishCovidResponse/SCRCdata/inst/templates`
+1. Copy the [upload_everything.R](https://github.com/ScottishCovidResponse/SCRCdata/blob/master/inst/templates/upload_dataset.R) script, located in `ScottishCovidResponse/SCRCdata/inst/templates`
 
 2. Edit the submission script to work with the `human/infection/SARS-CoV-2/scotland/mortality` dataset. Run the upload script (to upload metadata to the data repository) and save it here: `ScottishCovidResponse/SCRCdata/R/inst/scripts/scotgov_deaths.R`
 
