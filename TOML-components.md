@@ -4,7 +4,7 @@ There are only three types of TOML file:
 * distribution
 * samples
 
-These are all different ways of representing the estimate for a value. The value can be anything - the mean of something, the standard deviation, *etc.* The only way of describing that at the moment is the name - so you could have a data product called "latent-period", and it could just have a single point estimate:
+These are all different ways of representing the estimate for a value. The value can be anything - the mean of something, the standard deviation, *etc.* The only way of describing that at the moment is the name - so you could have a data product called `latent-period`, and it could just have a single point estimate:
 
 ```
 [latent-period]
@@ -12,7 +12,7 @@ type = "point-estimate"
 value = xxxx
 ```
 
-The component is taken as the last part of the name (in the above example, "period")... or it could have several components, for instance
+The component is taken as the last part of the name (in the above example, `period`)... or it could have several components, for instance
 
 ```
 [latent-period]
