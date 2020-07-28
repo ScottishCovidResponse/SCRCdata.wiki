@@ -2,7 +2,7 @@ Submission scripts for following datasets are available in the `inst/scripts` di
 
 | Dataset                   | Description                                    | Uploaded |
 | ---                       | ---                                            | ---      |
-| nrs_demographics          | Small area population estimates (2018) by age, sex, data zone (2011), and council area (2018) |  |
+| nrs_demographics          | Small area population estimates (2018) by age, sex, data zone (2011), and council area (2018) | ✔︎ |
 | ors_demographics          |                                                |          |
 | scotgov_deaths            | Number of deaths (weekly) associated with Covid-19 and the total number of deaths registered in Scotland, broken down by age and sex | ✔︎ |
 | scotgov_dz_lookup         | Geography lookup tables used for aggregation, from data zones (2011) to higher level geographies |  |
