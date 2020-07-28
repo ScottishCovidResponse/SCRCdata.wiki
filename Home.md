@@ -1,6 +1,6 @@
 ## Installation instructions
 
-This package is dependent on the SCRCdataAPI package being installed:
+This package is dependent on the SCRCdataAPI package being installed (in R):
 
 ```{r}
 library(devtools)
