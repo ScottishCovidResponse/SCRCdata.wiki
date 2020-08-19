@@ -4,7 +4,7 @@ This package is dependent on the SCRCdataAPI package being installed. Please run
 
 ```{r}
 library(devtools)
-install_github("ScottishCovidResponse/SCRCdataAPI")
+install_github("ScottishCovidResponse/SCRCdata")
 ```
 
 To install the package itself and load it into R:
