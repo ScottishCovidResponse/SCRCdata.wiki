@@ -8,7 +8,8 @@ The following submission script templates are available in the `inst/templates` 
 | upload_estimate_from_paper     | A point-estimate taken from a paper                                                       |
 | upload_multiple_estimates_from_paper | Multiple point-estimates taken from a paper                                         |
 | upload_distribution_from_paper | A distribution taken from a paper                                                         |
-| upload_table                   | A table or array, converted to an h5 file (but no source)                                 |
+| upload_table                   | A table converted to an h5 file (but no source)                                           |
+| upload_array                   | An array converted to an h5 file (but no source)                                          |
 | upload_everything              | An original source (e.g. website), a raw data file (e.g. csv file), a processing script, and a data product (e.g. h5 file) |
 
 
