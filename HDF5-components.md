@@ -1,7 +1,7 @@
 You should create a single HDF5 file for a single dataset. 
 
 ## Multiple components
-If your dataset contains multiple data topics / data items, for example the cases_and_management dataset (https://data.scrc.uk/object/152) contains information about nursing homes, testing, nhs24 calls, etc., then these can be included as separate components within a single HDF5 file. In the example linked above, components include:
+If your dataset contains multiple data topics / data items, for example the cases_and_management dataset contains information about nursing homes, testing, nhs24 calls, etc., then these can be included as separate components within a single HDF5 file. In the example linked above, components include:
 
 * call_centre/date-number_of_calls
 * confirmed_suspected_total/date-country-hospital
