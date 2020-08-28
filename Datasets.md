@@ -10,8 +10,8 @@ Submission scripts for following datasets are available in the `inst/scripts` di
 | scotgov_simd_income       | The Scottish Index of Multiple Deprivation (2020; income) |  |
 | scotgov_ur_classification | Urban Rural Classification                     |          |
 | ukgov_eng_lookup          |                                                |          |
-| ukgov_eng_oa_shapefile    |                                                |    ✔︎     |
-| ukgov_scot_dz_shapefile   | Data zone boundaries 2011                      |    ✔︎     |
+| ukgov_eng_oa_shapefile    |                                                | dataSCRC |
+| ukgov_scot_dz_shapefile   | Data zone boundaries 2011                      | dataSCRC |
 | defra_pollution           |                                                |          |
 |                           | Schools in Scotland                            |          |
 |                           | Care home data                                 |          |
