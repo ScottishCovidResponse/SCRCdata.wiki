@@ -13,3 +13,7 @@ Submission scripts for following datasets are available in the `inst/scripts` di
 | ukgov_eng_oa_shapefile    |                                                |    ✔︎     |
 | ukgov_scot_dz_shapefile   | Data zone boundaries 2011                      |    ✔︎     |
 | defra_pollution           |                                                |          |
+|                           | Schools in Scotland                            |          |
+|                           | Care home data                                 |          |
+|                           | Proportion of workers in each industry sector  |          |
+|                           | Death rate / birth rate                        |          |
